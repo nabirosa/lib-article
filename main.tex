@@ -1,0 +1,113 @@
+%--------------------
+% Packages
+% -------------------
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8x]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{gentium}
+%\usepackage{mathptmx} % Use Times Font
+
+
+\usepackage[pdftex]{graphicx} % Required for including pictures
+\usepackage[pdftex,linkcolor=black,pdfborder={0 0 0}]{hyperref} % Format links for pdf
+\usepackage{calc} % To reset the counter in the document after title page
+\usepackage{enumitem} % Includes lists
+\usepackage[version = 4]{mhchem} % chemistry package
+\usepackage[noabbrev,capitalize]{cleveref} %nicer crossreferencing
+\usepackage{rsc}%teaches bibtex the rsc referencing style
+
+\frenchspacing % No double spacing between sentences
+\linespread{1.2} % Set linespace
+\usepackage[a4paper, lmargin=0.1666\paperwidth, rmargin=0.1666\paperwidth, tmargin=0.1111\paperheight, bmargin=0.1111\paperheight]{geometry} %margins
+%\usepackage{parskip}
+
+\usepackage[all]{nowidow} % Tries to remove widows
+\usepackage[protrusion=true,expansion=true]{microtype} % Improves typography, load after fontpackage is selected
+
+\usepackage{lipsum} % Used for inserting dummy 'Lorem ipsum' text into the template
+
+
+%-----------------------
+% Set pdf information and add title, fill in the fields
+%-----------------------
+\hypersetup{ 	
+pdfsubject = {},
+pdftitle = {Exploring current issues in the lithium-ion battery suppy chain},
+pdfauthor = {Balazs Rory Banszki}
+}
+\title{A short glance into the sustainability of lithium-ion batteries}
+\author{Balazs Rory Banszki}
+\date{}
+
+%-----------------------
+% Begin document
+%-----------------------
+\begin{document} %All text i dokumentet hamnar mellan dessa taggar, allt ovanför är formatering av dokumentet
+
+\maketitle
+
+Ever since their first release to the commercial market in 1991, lithium-ion batteries (LIBs) have taken over the world. \cite{lib_overview} Today, they have found many applications: they're in cellphones, computer notebooks, power appliances, and perhaps most importantly, they're in electric vehicles and used in stationary grid storage applications. \cite{supply_risk} These last two are becoming increasingly obvious in their role to shift consumers away from fossil fuel dependence, thereby reducing carbon emissions and mitigating risks of climate change as much as possible.
+
+However, as any kind of production, LIBs come with their own cost. Mining, processing, and end-of-life treatment all have their own environmental and social impacts that are easy to look over, especially when viewing from the developed world. With this article, I aim to explore LIB technologies, look at their current supply chain and issues it contains, and introduce proposed alternatives to shift towards a truly sustainable future.
+
+\subsection*{Material Composition}
+
+The first LIB was made with a lithium cobalt oxide cathode (\ce{LiCoO2}) with a graphite anode. \cite{supply_risk} The way it works can be seen in \cref{lib_scheme}. The lithium ionizes from the graphite, moving into the electrolyte, then as the current reduces the metal in the cathode (cobalt, in this case), the lithium is able to move into the lattice.\cite{supply_risk} The reverse process happens upon charging.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{Screenshot 2025-11-13 at 14.46.13.png}
+    \caption{Main components of a lithium cobalt oxide - graphite battery during discharge \cite{supply_risk}}
+    \label{lib_scheme}
+\end{figure}
+
+The anode is commonly still graphite, with a copper current collector. The only available alternative, lithium titanate (\ce{Li4Ti5O12}), with an aluminium collector, while shortens charging time, reduces energy density, and is therefore only used in select applications, where power density is more important. \cite{supply_risk}
+
+For the cathode, different lithium compounds have been released onto the market. These include lithium manganese oxide (\ce{LiMn2O4}), lithium nickel manganese cobalt oxide (in varying ratios), and lithium nickel cobalt aluminium oxide (also in varying ratios).\cite{supply_risk} An alternative to these is lithium iron phosphate (\ce{LiFePO4}), which, although lower in energy density compared to the others above, is safer and cheaper to produce. \cite{supply_risk}
+
+From this we can see that the most commonly used materials, and most important in discussions when it comes to supply chain risks, is lithium, cobalt, nickel, and copper. Let's look at each of them.
+
+\subsection*{Mining}
+
+Most raw material for LIB production comes from mining. Before diving into the specific materials, let's go over effects that mining and ore smelting can cause in general to communities around the world\cite{war_on_want}:
+\begin{itemize}
+    \item Displacement of communities and land loss, often without proper compensation.
+    \item Biodiversity loss through habitat destruction.
+    \item Improper waste handling, leading to soil, water, and air pollution, having a serious impact on local people's health.
+    \item Economic dependence of local community can lead to corruption and tax avoidance.
+\end{itemize}
+
+While these are avoidable through proper environmental and social consultation, and legal restrictions and enforcement of general safety measures, it is often not the case, especially in the developing world. There is large amounts of money flowing into extracting raw materials, so in areas with low income, violent conflict is a high risk and human rights violations are prominent.\cite{war_on_want}
+
+Let's look at specific examples. Lithium is commonly mined using a technique called brine mining. \cite{earth_article} This process involves pumping underground saltwater to the surface where it is then evaporated. \cite{guardian_article} This practice is incredibly useful in dry areas like the Atacama desert in Chile. Chile supplies a quarter of lithium on the global market, and of course, there is an environmental and social cost to it. \cite{guardian_article} Brine mining requires not only saltwater, but freshwater resources as well, leading to 65\% of water being consumed by the mining industry. \cite{recycling} This quickly becomes a problem in areas already dry, taking away water from indigenous communities, as well as disrupting habitats of species such as the Andean flamingoes. \cite{guardian_article} Minerals containing copper are also prevalent in the Andes (blue rocks are common to see in Chile). As Chile is the top producer of copper as well, this puts even more economic pressure on the country to continue with mining operations, often ignoring indigenous people's right to consent and exacerbating the droughts caused by climate change. \cite{guardian_article}
+
+Indonesia has been rapidly expanding its nickel mining industry in the past decade, currently providing half of the world's nickel supply. \cite{indonesia} Due to land acquisition by mining companies, villages near nickel rich sites have been seeing rapid deforestation happen to make room for the extraction of the mineral. \cite{indonesia} On the island of Sulawesi, a one-of-a-kind biodiversity spot, this is driving extinction of endemic species, next to accelerating climate change through greenhouse gas emissions. \cite{indonesia} The local population has also been experiencing more frequent natural disasters, such as flash floods and landslides, which are particularly damaging to communities reliant on agriculture. \cite{indonesia} It is important to note the nuance of it: the influx of money has allowed for infrastructure projects to be funded and increased living standards in poorer regions. \cite{indonesia} However, the damage is not to be overlooked for the economic benefit, and mitigation efforts are crucial for the country and its future.
+
+Perhaps the most notorious metal on the list is cobalt, associated with heavy labour and human rights abuses. It is the Democratic Republic of the Congo that supplies the world with most of its cobalt. The key concept to be familiar with in this context is \textit{}{artisanal mining}. These miners work freelance, for a couple of dollars a day, without any personal protective equipment, mining tools, just digging with their hands, feeding into the supply chain.\cite{congo} They work around or often instead of excavators.\cite{congo} Despite it being banned, due to extreme poverty, people still take the job and work in inhumane, slave-like conditions, and are often forced to send their children as well. \cite{congo} The country is being taken over by mining, entire villages are being displaced to make place for them, and it has become the only way people can make money in some areas. \cite{congo} In more extreme cases, militias kidnap children to force them to work in the mines, taking the money they earn. \cite{congo} Collapsing mineshafts are a daily occurrence, due to lack of professional training, and people die while mining companies reap the profits to produce the parts necessary for our dear electronic devices. \cite{congo}
+
+\subsection*{What To Do}
+
+LIBs are an important technology for the future. Despite all emissions and energy use from mining, transport, and production, it is still preferable to use them in electric vehicles and stationary grid storage applications to phase out the use of fossil fuels.\cite{bess} It is necessary to procure these items to stay under 2°C warming since industrialisation by 2050, that is undeniable. \cite{war_on_want} However, that is not to say we need to keep business as usual: there are things to do to move away from unsustainable extractive practices. \cite{war_on_want}
+
+Going back to the example of the DRC. It is almost impossible on the market to avoid Congolese cobalt. \cite{war_on_want} Artisanal miners are also not calling for the end to the industry, rather, they call for formalisation, proper protective equipment, and tighter regulations that are actually enforced. \cite{war_on_want} Battery producers are able to put pressure on mining corporations by conducting proper due diligence in their supply chain, ensuring the least amount of environmental harm and no human rights abuses are being committed by the people they are doing business with. \cite{war_on_want}
+
+By this point, it must be painfully obvious, the part that hasn't been discussed yet. The circular economy is the future, so introducing circularity into the LIB supply chain is incredibly important. However, at the moment, there are some staggering statistics about recycling within LIB production: less than 1 percent of lithium is recycled. \cite{mining_reducing} While this statistic is better for other metals, there is about a million ton LIBs being produced each year, while the capacity of worldwide recycling plants is a third of this weight. \cite{recycling} 
+
+As most electronics, LIBs are also really important to be handled properly at their end-of-life. The ones ending up in landfill pollute groundwater with poisonous metals, and can easily cause fires. \cite{recycling} First, to understand the barriers to increasing rate of recycling, let's look at their methodologies.
+
+Direct recycling means to disassemble the battery, and recondition the materials for new use, however, this is costly and fidgety, especially working within plants that deal with lots of different LIBs, made by different companies.\cite{recycling} The most common technology at the moment is pyrometallurgy: the materials, after disassembly, are smelted to give an alloy of metals, mostly nickel, cobalt, copper, and iron, while lithium and aluminium is left in the slag and discarded. \cite{recycling} Emerging technologies use hydrometallurgy: the materials are dissolved into an aqueous solution and the metals are extracted by varying the pH or into organic solutions. \cite{recycling} Facilities also use a combination of the two methodologies, and hydrometallurgy is highly preferred by the industry, as those type of plants are easier and cheaper to set up. \cite{recycling}
+
+Of course, recycling is not a one-size-fits-all technology, especially not when dealing with such a varying array of metals. It is important to know the composition of batteries before processing can begin in the most efficient way. \cite{mining_reducing} However, there is a lack of standardisation throughout the industry: it is in their interest to now label their batteries to ensure competition in the market. \cite{mining_reducing} This is something that governments can help regulate; they are also the ones able to implement tighter regulations regarding end-of-lie responsibility of battery producers, and address the lack of standards for battery performance and durability. \cite{mining_reducing}
+
+There are alternative solutions to move away from dependence on mining by curbing demand for raw materials. As mentioned above, increasing lifetime requirements can reduce need for continuous production. \cite{mining_reducing} However, a serious limitation to this approach is consumers switching / upgrading vehicles or equipment before the end of the battery lifetime. \cite{mining_reducing} So in parallel, policies discouraging private car ownership through investing in public transport and cycling infrastructure. \cite{mining_reducing} Batteries unsuitable for one purpose can find new life in other uses as well: used EV batteries have been proposed to be reused in grid storage applications. \cite{mining_reducing}
+
+\subsection*{Conclusion}
+
+This short article aimed to introduce current issues and future possibilities in the LIB industry. Exploring the source of raw materials lead to discovering great environmental and social harms. Curbing reliance on the mining industry is essential in this moment, to ensure communities in arid areas of Chile have access to water, and the people of the Congo are treated humanely and are freed from modern day slavery. Increasing policy and regulation regarding recycling is an important part of the solution, and to move towards a circular economy.
+
+However, the most powerful thing to do is to talk about these issues: increasing awareness of recycling practices and the pollution caused by improper waste handling can help people participate in this process, and putting pressure on organisations to work with ethical suppliers and increase their responsibilities regarding end-of-life treatment is key in fighting for overarching sustainability within the industry.
+
+\bibliography{export}
+\bibliographystyle{rsc}
+
+\end{document}
